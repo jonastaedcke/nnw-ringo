@@ -1,5 +1,25 @@
 # Changelog
 
+## [1.27.0](https://github.com/jonastaedcke/nnw-ringo/compare/v1.26.1...v1.27.0) (2026-12-04)
+
+### Added
+
+* darken the page in dark mode so it glows less on OLED displays
+* head an audio enclosure's player with the episode title
+* hide the "appeared first on" line WordPress feeds end articles with
+* set an opening note in brackets in bold
+* set the images of a Jetpack image comparison side by side
+* show a WordPress post embedded in another at its own height
+* show loose caption text after an image as its caption
+
+### Fixed
+
+* put a quote's closing citation on a line of its own
+
+### Changed
+
+* drop three grays only increased contrast used
+
 ## [1.26.1](https://github.com/jonastaedcke/nnw-ringo/compare/v1.26.0...v1.26.1) (2026-11-27)
 
 ### Fixed

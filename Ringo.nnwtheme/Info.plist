@@ -11,9 +11,9 @@
 	<key>CreatorName</key>
 	<string>Jonas Taedcke</string>
 	<key>Version</key>
-	<integer>39</integer>
+	<integer>40</integer>
 	<key>CFBundleShortVersionString</key>
-	<string>1.26.1</string>
+	<string>1.27.0</string>
 	<key>NSHumanReadableCopyright</key>
 	<string>Copyright © 2026 Jonas Taedcke</string>
 </dict>
