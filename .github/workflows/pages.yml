@@ -21,4 +21,4 @@ concurrency:
 
 jobs:
   pages:
-    uses: dave-atx/nnw-theme/.github/workflows/theme-pages.yml@627a75d67304f3f960875b29e897602b2f1f5ae8 # v2
+    uses: dave-atx/nnw-theme/.github/workflows/theme-pages.yml@959662e9497a8c9a3a67f322b8b8eb9d640e5252 # v2
