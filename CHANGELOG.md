@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.28.0](https://github.com/jonastaedcke/nnw-ringo/compare/v1.27.0...v1.28.0) (2026-12-11)
+
+### Added
+
+* blend the page into NetNewsWire's toolbars on iOS and iPadOS
+* drop pretty text wrapping, so the running text fills the column's full width, and keep a paragraph's last word off a line of its own
+
+### Fixed
+
+* match the page's colors to NetNewsWire's on every device, which makes dark mode look noticeably different
+* point a table of contents' links to the article, not the feed's home page
+* redraw the table of contents button: its three lines sit centered on the R beside it, equally thick and further apart
+* show a teaser for another article as a card like a bookmark's
+
 ## [1.27.0](https://github.com/jonastaedcke/nnw-ringo/compare/v1.26.1...v1.27.0) (2026-12-04)
 
 ### Added
