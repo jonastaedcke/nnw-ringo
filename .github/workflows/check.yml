@@ -11,4 +11,4 @@ permissions:
 
 jobs:
   check:
-    uses: dave-atx/nnw-theme/.github/workflows/theme-check.yml@959662e9497a8c9a3a67f322b8b8eb9d640e5252 # v2
+    uses: dave-atx/nnw-theme/.github/workflows/theme-check.yml@c487938459c023e7cad353ece5d66e4b595054ce # v2

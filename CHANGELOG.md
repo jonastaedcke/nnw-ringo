@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.29.0](https://github.com/jonastaedcke/nnw-ringo/compare/v1.28.0...v1.29.0) (2026-12-19)
+
+### Added
+
+* show embedded X posts in dark mode when the system is dark
+
+### Fixed
+
+* end a short article's page at the window's lower edge on iOS and iPadOS
+* hide sign-up forms left without their fields
+* keep a table's caption still while the table scrolls
+* keep short table cells to one line and scroll the table instead
+* keep embedded social media posts in the text column
+
 ## [1.28.0](https://github.com/jonastaedcke/nnw-ringo/compare/v1.27.0...v1.28.0) (2026-12-11)
 
 ### Added
