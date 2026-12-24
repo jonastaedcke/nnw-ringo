@@ -62,12 +62,12 @@ body:
         - iPhone and iPad: bottom of NetNewsWire's settings
       multiple: true
       options:
+        - '7.4.1 (Mac)'
         - '7.4 (Mac)'
         - '7.3.1 (Mac)'
-        - '7.3 (Mac)'
+        - '7.4.1 (iPhone, iPad)'
         - '7.4 (iPhone, iPad)'
         - '7.3.1 (iPhone, iPad)'
-        - '7.3 (iPhone, iPad)'
         - 'Beta (Mac)'
         - 'TestFlight (iPhone, iPad)'
         - 'Older'
