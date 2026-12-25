@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.29.1](https://github.com/jonastaedcke/nnw-ringo/compare/v1.29.0...v1.29.1) (2026-12-25)
+
+### Fixed
+
+* fade the article behind an open dialog instead of blurring it
+* open every footnote with its number and an arrow back up, cover the page behind it in its background color and keep its popover off its marker and from scrolling the page sideways
+* fold WordPress accordions like details boxes
+* keep symbol images in the line of their text
+* open an image in the viewer when its link leads to the same file
+* set code in code blocks at the code size, not smaller still
+
 ## [1.29.0](https://github.com/jonastaedcke/nnw-ringo/compare/v1.28.0...v1.29.0) (2026-12-19)
 
 ### Added

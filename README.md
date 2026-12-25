@@ -20,44 +20,36 @@
 
 - **Images across the full width.** Photos run into the margins on the Mac and
   from edge to edge on iPhone; their caption stays in the column.
-- **Native fonts and colors.** San Francisco in your text size, in colors for
-  light and dark mode that meet the WCAG contrast ratio.
-- **Comfortable line length.** A narrow column that grows with the text size,
-  with headlines in balanced lines.
-- **Embedded videos and posts.** Videos fill the column at 16:9; posts from
-  social networks are centered like other media.
+- **Native fonts and colors.** San Francisco in your text size, in a column that
+  grows with it and colors that meet the WCAG contrast ratio.
+- **Embedded Mastodon posts.** Posts from Mastodon and other social networks
+  show at their own height, centered in the column.
+- **Notes, cards and tables.** Notes, tips and warnings carry a colored bar and
+  title; bookmarks become cards, wide tables and code blocks scroll.
 - **Podcasts.** Episodes play at the end of the article, in a card with their
   cover, a player and their title, length and size.
-- **Notes, tips and warnings.** They stand out with a colored bar and title,
-  from a calm blue note to a red warning.
-- **Cards and tables.** Bookmarks become cards; wide tables and code blocks
-  scroll.
 
 <details>
 <summary>With <b>Article JavaScript</b> on in NetNewsWire, the Ringo theme adds more; it stays readable without it.</summary>
 
-- **Contents and update dot.** Three lines beside the theme logo show just the
-  headings; a blue dot on it marks a new version on GitHub.
-- **Images up close.** On the Mac, a click opens a photo large in the window,
-  with its caption and arrows to the article’s other images.
-- **Share by email.** The theme settings send the article by email as a clean
-  page of text and links, readable in any mail app.
 - **Footnotes in place.** Footnotes from common blogs and newsletters open in a
   popover next to their marker; the notes at the end sit apart.
+- **Contents and update dot.** Three lines beside the theme logo show just the
+  headings; a blue dot on it marks a new version on GitHub.
 - **Colored code.** Code blocks are colored by their language, with a menu to
   pick another one and a button that copies the code.
-- **Relative dates.** The article header tells you how long ago an article came
-  out, in your language; a click shows the full date.
-- **Sections, links and emphasis.** Headings that link to themselves show a thin
-  #; links to other sites are underlined.
-- **Abbreviations explained.** Point at or tap a dotted abbreviation, and its
-  meaning opens in a small tooltip.
-- **Kickers and long bylines.** A topic before a colon moves above the title; a
-  long byline names the first two authors and how many more.
-- **Short videos in portrait.** Short videos stand upright, other videos keep
-  their proportions and fit the window.
+- **Share by email.** The theme logo in the article header sends the article by
+  email as a clean page of text and links.
 - **Tidy articles.** Stray line breaks, empty paragraphs and a repeated title
-  disappear, and text without paragraphs gets them.
+  disappear; small previews give way to the full image.
+- **Images up close.** On the Mac, a click opens a photo large in the window,
+  with its caption and arrows to the article’s other images.
+- **Embedded videos.** Videos fill the column at 16:9, short videos stand in
+  portrait, and every video fits the window.
+- **Kickers, bylines and dates.** A topic before a colon moves above the title,
+  a long byline names two authors; the date tells how long ago.
+- **Links, sections and abbreviations.** Headings that link to themselves show a
+  thin #, links to other sites are underlined, abbreviations get a tooltip.
 
 </details>
 
