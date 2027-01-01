@@ -1,5 +1,27 @@
 # Changelog
 
+## [1.30.0](https://github.com/jonastaedcke/nnw-ringo/compare/v1.29.1...v1.30.0) (2027-01-01)
+
+### Added
+
+* show a link's URL in a tooltip beside it on the Mac
+
+### Fixed
+
+* leave hidden headings out of the table of contents
+* keep an image in a box's heading from opening when a tap on it folds the box
+* open an image in the viewer when a link wraps its whole figure
+* open Feed Info on iOS when the feed icon is tapped
+* show floated images without a tinted frame
+* show the link below an article without its https://
+* show the title above Reactor's articles instead of "Article"
+* remove the gap above an article whose repeated title is hidden
+
+### Changed
+
+* drop support for NetNewsWire before 7.4
+* leave Less out of the languages for code blocks
+
 ## [1.29.1](https://github.com/jonastaedcke/nnw-ringo/compare/v1.29.0...v1.29.1) (2026-12-25)
 
 ### Fixed

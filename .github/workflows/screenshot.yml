@@ -21,7 +21,7 @@ permissions:
 
 jobs:
   screenshot:
-    uses: dave-atx/nnw-theme/.github/workflows/theme-screenshot.yml@f949eaa9357fa5f9c14951042383808c54bdbbc8 # v2
+    uses: dave-atx/nnw-theme/.github/workflows/theme-screenshot.yml@2ca6f56a9e5a9bd9052da22640f5d78440dc1f49 # v2
     with:
       fixture: ${{ inputs.fixture }}
       appearance: ${{ inputs.appearance }}
